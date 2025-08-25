@@ -29,6 +29,12 @@ export default async function SSRPage() {
   return (
     <div className={`container ${pageStyles.pageContainer}`}>
       <h1 className={pageStyles.title}>SSR Example: Posts</h1>
+      <p className={pageStyles.pageDesc}>
+        This is a <strong>Server Side Rendering (SSR)</strong> example, where
+        the data is fetched on the server at request time and sent with the
+        HTML.
+      </p>
+
       <div className={pageStyles.posts}>
         {posts.map((post) => (
           <div key={post.id} className={pageStyles.post}>
