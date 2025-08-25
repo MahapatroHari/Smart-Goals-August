@@ -27,8 +27,12 @@ const Page = async () => {
 
   try {
     candidates = await fetchCandidates();
-  } catch (e: any) {
-    error = e.message || "Unable to fetch candidates";
+  } catch (e: unknown) {
+    if (e instanceof Error) {
+      error = e.message;
+    } else {
+      error = "Unable to fetch candidates";
+    }
   }
 
   return (
