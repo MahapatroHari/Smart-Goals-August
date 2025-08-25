@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  max-width: 540px;
+  padding: 0 15px;
+  margin: 0 auto;
+
+  @media (width >= $breakpoint-laptop) {
+    padding: 0;
+    max-width: 1090px;
+  }
+}
+
+h1,
+h2 {
+  margin-bottom: 20px;
+
+  @media (width >= $breakpoint-laptop) {
+    margin-bottom: 30px;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

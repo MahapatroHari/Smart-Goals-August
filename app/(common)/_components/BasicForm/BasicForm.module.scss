@@ -1,0 +1,22 @@
+.formContainer {
+  width: 100%;
+  background: $color-beige;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 100px auto 0;
+
+  @media (width >= $breakpoint-laptop) {
+    width: 420px;
+  }
+
+  .formTitle {
+    text-align: center;
+  }
+
+  .buttonWrapper {
+    width: 100%;
+    .submitButton {
+      margin: 0 auto;
+    }
+  }
+}

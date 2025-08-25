@@ -1,0 +1,36 @@
+.headerTop {
+  color: $color-beige;
+  background: $color-gray;
+  width: 100%;
+  font-size: 28px;
+  font-weight: 700;
+  border-bottom: 1px solid $color-beige;
+  padding: 10px;
+
+  @media (width >= $breakpoint-laptop) {
+    font-size: 40px;
+  }
+}
+
+.headerBottom {
+  display: none;
+  color: $color-beige;
+  position: sticky;
+  top: 0;
+  background: $color-m-gray;
+  padding: 10px;
+  ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+    li {
+      font-size: 24px;
+      font-weight: 500;
+    }
+  }
+
+  @media (width >= $breakpoint-laptop) {
+    display: block;
+  }
+}

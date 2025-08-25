@@ -1,0 +1,60 @@
+.tableWrapper {
+  overflow-x: auto; // for responsiveness
+  margin-top: 1rem;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: $color-white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    th,
+    td {
+      padding: 12px 15px;
+      text-align: left;
+      border: 1px solid $color-l-gray;
+    }
+
+    th {
+      background-color: $color-beige;
+      color: $color-gray;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    td {
+      color: $color-gray;
+
+      a {
+        color: $color-button;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+      background-color: $color-l-gray;
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: $breakpoint-laptop) {
+  .tableWrapper {
+    table {
+      th,
+      td {
+        padding: 10px 8px;
+        font-size: 0.9rem;
+      }
+    }
+  }
+}

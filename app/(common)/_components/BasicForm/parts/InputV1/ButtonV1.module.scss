@@ -1,0 +1,17 @@
+.ButtonV1Container {
+  width: max-content;
+  button {
+    font-size: 18px;
+    padding: 10px 26px;
+    background: $color-button;
+    color: $color-white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      background: $color-button-dark;
+    }
+  }
+}

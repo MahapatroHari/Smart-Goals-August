@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+const path = require("path");
 
-const nextConfig: NextConfig = {
-  /* config options here */
+module.exports = {
+  sassOptions: {
+    includePaths: [path.join(__dirname, "app/_styles")],
+    additionalData: `@import "_variables.scss";`, // no absolute path, just the filename
+  },
 };
-
-export default nextConfig;
