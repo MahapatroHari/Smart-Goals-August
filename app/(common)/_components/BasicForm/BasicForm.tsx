@@ -71,7 +71,7 @@ export default function BasicForm() {
           body: JSON.stringify({
             title: `${firstName} ${lastName}`,
             status: "publish",
-          }), 
+          }),
         }
       );
 
@@ -113,7 +113,7 @@ export default function BasicForm() {
         setApiError(acfResult.message || "Failed to save");
       }
     } catch (err) {
-      setApiError("Unable to reach server.");
+      setApiError(`${err}`);
     } finally {
       setLoading(false);
     }

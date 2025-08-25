@@ -11,9 +11,10 @@ export default function NotFound() {
         <p className={styles.message}>
           The page you are looking for does not exist.
         </p>
-        <a href="/">
+
+        <Link href="/">
           <p className={styles.goHome}>Go back to Home</p>
-        </a>
+        </Link>
       </div>
     </div>
   );

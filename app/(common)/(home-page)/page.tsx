@@ -1,4 +1,3 @@
-// app/page.tsx
 import BasicForm from "../_components/BasicForm/BasicForm";
 import styles from "./page.module.scss";
 
@@ -28,7 +27,7 @@ const Page = async () => {
 
   try {
     candidates = await fetchCandidates();
-  } catch (e: any) {
+  } catch (e: Error) {
     error = e.message || "Unable to fetch candidates";
   }
 

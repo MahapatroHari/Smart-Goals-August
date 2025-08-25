@@ -1,25 +1,26 @@
 import React from "react";
 import styles from "./Header.module.scss";
+import Link from "next/link";
 
 const Header = () => {
   return (
     <>
       <div className={styles.headerTop}>
-        <a href="/">Smart Goals Demo</a>
+        <Link href="/">Smart Goals Demo</Link>
       </div>
       <div className={styles.headerBottom}>
         <ul>
           <li className={styles.navItem}>
-            <a href="/">Basic Form</a>
+            <Link href="/">Basic Form</Link>
           </li>
           <li className={styles.navItem}>
-            <a href="/csr/demo">CSR</a>
+            <Link href="/csr/demo">CSR</Link>
           </li>
           <li className={styles.navItem}>
-            <a href="/ssr/demo">SSR</a>
+            <Link href="/ssr/demo">SSR</Link>
           </li>
           <li className={styles.navItem}>
-            <a href="/ssg/demo">SSG/ISR</a>
+            <Link href="/ssg/demo">SSG/ISR</Link>
           </li>
         </ul>
       </div>
