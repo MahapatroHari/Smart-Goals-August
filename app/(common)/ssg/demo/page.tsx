@@ -31,12 +31,11 @@ export default async function SSGPage() {
     <div className={`container ${pageStyles.pageContainer}`}>
       <h1 className={pageStyles.title}>SSG Example: Posts</h1>
       <p className={pageStyles.pageDesc}>
-        This is a <strong>Static Site Generation (SSG)</strong> example with
-        <strong> Incremental Static Regeneration (ISR)</strong>, where the page
-        is pre-rendered at build time and can be updated in the background at a
-        defined interval. I defined "revalidate: 60" here.
+        This is a &quot;Static Site Generation (SSG)&quot; example with
+        &quot;Incremental Static Regeneration (ISR)&quot;, where the page is
+        pre-rendered at build time and can be updated in the background at a
+        defined interval.
       </p>
-
       <div className={pageStyles.posts}>
         {posts.map((post) => (
           <div key={post.id} className={pageStyles.post}>

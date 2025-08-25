@@ -36,10 +36,9 @@ const CSRpage = () => {
     <div className={`container ${pageStyles.pageContainer}`}>
       <h1 className={pageStyles.title}>CSR Example: Posts</h1>
       <p className={pageStyles.pageDesc}>
-        This is a <strong>Client Side Rendering (CSR)</strong> example, where
-        the data is fetched directly in the browser on each request.
+        This is a &quot;Client Side Rendering (CSR)&quot; example, where the
+        data is fetched directly in the browser on each request.
       </p>
-
       <div className={pageStyles.posts}>
         {posts.map((post) => (
           <div key={post.id} className={pageStyles.post}>
