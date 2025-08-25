@@ -50,26 +50,16 @@ const Page = async () => {
                 <th>ID</th>
                 <th>Full Name</th>
                 <th>Email</th>
-                <th></th>
               </tr>
             </thead>
             <tbody>
-              {candidates.map((c) => (
+              {candidates.map((c, index) => (
                 <tr key={c.id}>
                   <td>{c.id}</td>
                   <td>
                     {c.acf?.first_name} {c.acf?.last_name}
                   </td>
                   <td>{c.acf?.email}</td>
-                  {c.acf?.resume ? (
-                    <td>
-                      <a target="_blank" href={c.acf?.resume}>
-                        Resume
-                      </a>
-                    </td>
-                  ) : (
-                    <td></td>
-                  )}
                 </tr>
               ))}
             </tbody>
